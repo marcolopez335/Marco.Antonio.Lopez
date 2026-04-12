@@ -132,6 +132,9 @@
 \section{Education}
   \resumeSubHeadingListStart
     \resumeSubheading
+      {The University of Texas at Arlington}{August 2025 -- May 2027}
+      {B.S. Computer Engineering (In Progress)}{Arlington, TX}
+    \resumeSubheading
       {Tarrant County College, Southeast Campus}{August 2020 -- May 2023}
       {Associate of Science in Engineering}{Arlington, TX}
     \resumeSubheading
@@ -143,18 +146,27 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages}{: Java, Python, C/C++, JavaScript, HTML/CSS, \LaTeX, Bash, zsh} \\
-     \textbf{Developer Tools}{: Git, Docker, VS Code, Visual Studio, PyCharm, IntelliJ, Eclipse} \\
-     \textbf{Libraries}{: pandas, NumPy, Matplotlib}\\
-     \textbf{CAD Software}{: PTC Creo, Fusion 360}\\
-     \textbf{3D Printing}{: SLA, SLS}\\
-     \textbf{Spoken Languages}{: English, Spanish }\\
+     \textbf{Languages}{: Python, R, SQL, Rust, Java, C/C++, Lua, JavaScript, HTML/CSS, \LaTeX, Bash, zsh} \\
+     \textbf{Data \& Analytics}{: Tableau, Alteryx, pandas, NumPy, Matplotlib, scikit-learn, PyTorch} \\
+     \textbf{Developer Tools}{: Git, Docker, VS Code, PyCharm, IntelliJ, Visual Studio} \\
+     \textbf{CAD Software}{: PTC Creo, Fusion 360} \\
+     \textbf{Spoken Languages}{: English, Spanish} \\
     }}
  \end{itemize}
 
 %-----------EXPERIENCE-----------
 \section{Experience}
   \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Engineering Aide Specialist}{2023 -- Present}
+      {Lockheed Martin}{Fort Worth, TX}
+      \resumeItemListStart
+        \resumeItem{Performed data analysis and built interactive dashboards in Tableau and Alteryx to surface trends and support engineering decision-making.}
+        \resumeItem{Transformed and cleaned large datasets using Python, R, and SQL, building reproducible pipelines for downstream reporting and modeling.}
+        \resumeItem{Developed machine learning models to predict and forecast key data trends, enabling the team to plan ahead with data-driven insights.}
+        \resumeItem{Authored an internal Python library that standardizes connections to the team's databases, eliminating repetitive boilerplate and streamlining onboarding for new analysts.}
+      \resumeItemListEnd
 
     \resumeSubheading
       {Library Service Representative}{August 2021 -- Present}
@@ -184,16 +196,6 @@
         \resumeItem{Provided exceptional customer service, offering product recommendations and answering inquiries about ingredients, flavors, and allergens.}
     \resumeItemListEnd
 
-    \resumeSubheading
-      {Customer Service Representative}{August 2017 -- August 2019}
-      {The Home Depot}{Grand Prairie, TX}
-      \resumeItemListStart
-        \resumeItem{Assisted customers in finding products, answering questions, and providing information on product features, specifications, and usage.}
-        \resumeItem{Processed customer orders accurately and efficiently, ensuring timely delivery or pickup.
-Resolved customer complaints and concerns in a professional and courteous manner, utilizing effective problem-solving skills to achieve customer satisfaction.}
-        \resumeItem{Utilized computer systems and software applications to access product information, check inventory availability, and place orders.}
-      \resumeItemListEnd
-
   \resumeSubHeadingListEnd
 
 
@@ -201,18 +203,22 @@ Resolved customer complaints and concerns in a professional and courteous manner
 \section{Projects}
     \resumeSubHeadingListStart
     \resumeProjectHeading
-          {\textbf{Simple Locking Mechanism} $|$ \emph{PTC Creo}}{January 2023 -- Present}
+          {\textbf{Sennen Game Engine} $|$ \emph{Rust, Lua, Python, PyTorch}}{2025 -- Present}
           \resumeItemListStart
-            \resumeItem{Developed a locking mechanism using PTC Creo, a powerful computer-aided design (CAD) software, to enhance the security and functionality of a mechanical device. Leveraging the capabilities of PTC Creo, the project involved designing, modeling, and simulating a simple yet effective locking mechanism that could be implemented in various applications.}
-            % \resumeItem{Utilized PTC Creo's intuitive interface and robust design tools to create a 3D model of the locking mechanism.}
-            % \resumeItem{Documented the design process, including sketches, drawings, and annotations.}
+            \resumeItem{Built a Yu-Gi-Oh game engine in Rust with embedded Lua scripting, running 21,000+ EDOPro/ProjectIgnis card scripts unmodified for full card accuracy.}
+            \resumeItem{Differential-tested against the reference ygopro-core C++ engine, achieving 13,153/13,153 cards matched (100\%) in synced state comparison with zero failures.}
+            \resumeItem{Exposed the engine to Python via PyO3 and trained an 18M-parameter PPO self-play reinforcement learning agent with mixed-precision GPU training.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{DuelScript} $|$ \emph{Rust, PEG, PyO3}}{2025 -- Present}
+          \resumeItemListStart
+            \resumeItem{Designed a domain-specific language and compiler in Rust that replaces Lua card scripts with a readable, type-safe declarative format compatible with EDOPro/YGOPro engines.}
+            \resumeItem{Automated migration of 13,219/13,298 existing Lua scripts (99.4\%) with bit-identical engine-compatible output verified against the original Lua.}
           \resumeItemListEnd
       \resumeProjectHeading
           {\textbf{Encrypto} $|$ \emph{Python}}{July 2022 -- Present}
           \resumeItemListStart
-            \resumeItem{Developed a Discord bot capable of encrypting and decrypting messages on user command, enhancing communication privacy and security within the platform. Leveraged Python and the Discord API to create a versatile and user-friendly bot that offered end-to-end encryption for sensitive conversations.}
-            % \resumeItem{Implemented encryption algorithms, such as AES or RSA, to ensure secure message transmission and storage.}
-            % \resumeItem{Conducted rigorous testing and debugging to identify and resolve potential vulnerabilities or issues related to encryption and decryption procedures.}
+            \resumeItem{Developed a Discord bot capable of encrypting and decrypting messages on user command using the Discord API, providing end-to-end encryption for private conversations.}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 
@@ -229,7 +235,7 @@ Resolved customer complaints and concerns in a professional and courteous manner
 {Machine Learning Engineer at Discord}{}
 \resumeSubheading
 {Mathew Puente}
-{\href{mailto:evanshrestha@gmail.com}{\underline{mathewjpuente@gmail.com}}}
+{\href{mailto:mathewjpuente@gmail.com}{\underline{mathewjpuente@gmail.com}}}
 {Software Engineer at Lockheed Martin}{}
 \resumeSubHeadingListEnd
 %-------------------------------------------
