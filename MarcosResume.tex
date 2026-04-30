@@ -11,7 +11,10 @@
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
-\input{glyphtounicode}
+\usepackage{ifpdf}
+\ifpdf
+  \input{glyphtounicode}
+\fi
 
 
 %----------FONT OPTIONS----------
@@ -51,7 +54,9 @@
 }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
 
 % Ensure that generate pdf is machine readable/ATS parsable
-\pdfgentounicode=1
+\ifpdf
+  \pdfgentounicode=1
+\fi
 
 %-------------------------
 % Custom commands
@@ -122,7 +127,7 @@
 
 \begin{center}
     \textbf{\Huge \scshape Marco A Lopez} \\ \vspace{1pt}
-    \small 214-621-5290 $|$ \href{mailto:x@x.com}{\underline{marcoalopez0730@gmail.com}} $|$ 
+    \small \href{mailto:marcoalopez0730@gmail.com}{\underline{marcoalopez0730@gmail.com}} $|$
     \href{https://linkedin.com/in/marco-lopez-67a264149/}{\underline{linkedin.com/in/marco-lopez-67a264149/}} $|$
 \href{https://github.com/marcolopez335}{\underline{github.com/marcolopez335}}
 \end{center}
@@ -133,24 +138,23 @@
   \resumeSubHeadingListStart
     \resumeSubheading
       {The University of Texas at Arlington}{August 2025 -- May 2027}
-      {B.S. Computer Engineering (In Progress)}{Arlington, TX}
+      {B.S. in Computer Engineering (In Progress)}{Arlington, TX}
     \resumeSubheading
       {Tarrant County College, Southeast Campus}{August 2020 -- May 2023}
-      {Associate of Science in Engineering}{Arlington, TX}
+      {Engineering Coursework}{Arlington, TX}
     \resumeSubheading
       {Texas Christian University}{August 2017 -- May 2019}
-      {B.S Mechanical Engineering}{Fort Worth, TX}
+      {Mechanical Engineering Coursework}{Fort Worth, TX}
   \resumeSubHeadingListEnd
   
 %-----------PROGRAMMING SKILLS-----------
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages}{: Python, R, SQL, Rust, Java, C/C++, Lua, JavaScript, HTML/CSS, \LaTeX, Bash, zsh} \\
-     \textbf{Data \& Analytics}{: Tableau, Alteryx, pandas, NumPy, Matplotlib, scikit-learn, PyTorch} \\
-     \textbf{Developer Tools}{: Git, Docker, VS Code, PyCharm, IntelliJ, Visual Studio} \\
-     \textbf{CAD Software}{: PTC Creo, Fusion 360} \\
-     \textbf{Spoken Languages}{: English, Spanish} \\
+     \textbf{Languages}{: Python, Rust, SQL, Lua, R, Bash, JavaScript} \\
+     \textbf{ML \& Data}{: PyTorch, scikit-learn, NumPy, pandas, Matplotlib, CUDA, Tableau, Alteryx} \\
+     \textbf{Tools \& Infra}{: Git, Docker, Linux, GitHub Actions, Cargo, PyO3} \\
+     \textbf{Spoken Languages}{: English (native), Spanish (fluent)} \\
     }}
  \end{itemize}
 
@@ -162,19 +166,19 @@
       {Engineering Aide Specialist}{2023 -- Present}
       {Lockheed Martin}{Fort Worth, TX}
       \resumeItemListStart
-        \resumeItem{Performed data analysis and built interactive dashboards in Tableau and Alteryx to surface trends and support engineering decision-making.}
-        \resumeItem{Transformed and cleaned large datasets using Python, R, and SQL, building reproducible pipelines for downstream reporting and modeling.}
-        \resumeItem{Developed machine learning models to predict and forecast key data trends, enabling the team to plan ahead with data-driven insights.}
-        \resumeItem{Authored an internal Python library that standardizes connections to the team's databases, eliminating repetitive boilerplate and streamlining onboarding for new analysts.}
+        \resumeItem{Designed and shipped 20+ interactive Tableau and Alteryx dashboards over multi-million-row engineering datasets, surfacing trends that drove cross-team decisions.}
+        \resumeItem{Built 10+ reproducible Python, R, and SQL pipelines to clean and transform millions of rows for downstream reporting and modeling.}
+        \resumeItem{Trained machine learning models to forecast key engineering metrics, enabling proactive, data-driven planning.}
+        \resumeItem{Authored an internal Python library standardizing database connections across the team, eliminating boilerplate and accelerating analyst onboarding.}
       \resumeItemListEnd
 
     \resumeSubheading
-      {Library Service Representative}{August 2021 -- Present}
+      {Library Service Representative}{August 2021 -- October 2023}
       {Grand Prairie Memorial Library}{Grand Prairie, TX}
       \resumeItemListStart
-        \resumeItem{Assisted patrons with various computer-related inquiries, including troubleshooting, software usage, and device configuration.}
-        \resumeItem{Provided guidance and support for completing forms, documents, and printing services.}
-        \resumeItem{Collaborated with a team of librarians and staff to ensure efficient operations and a welcoming environment for library patrons.}
+        \resumeItem{Triaged technical issues for patrons, including hardware troubleshooting, software usage, and device configuration.}
+        \resumeItem{Guided patrons through digital forms, document workflows, and print services.}
+        \resumeItem{Coordinated with library staff to maintain efficient daily operations and a welcoming patron environment.}
       \resumeItemListEnd
       
 % -----------Multiple Positions Heading-----------
@@ -187,15 +191,6 @@
 %    \resumeSubHeadingListEnd
 %-------------------------------------------
 
-    \resumeSubheading
-      {Bakery Clerk}{March 2020 -- December 2020}
-      {Whole Foods Market}{Dallas, TX}
-      \resumeItemListStart
-        \resumeItem{Prepared and baked a variety of artisan bread, pastries, cakes, and other baked goods according to established recipes and standards.}
-        \resumeItem{Maintained a clean and organized work area, following food safety and sanitation guidelines.}
-        \resumeItem{Provided exceptional customer service, offering product recommendations and answering inquiries about ingredients, flavors, and allergens.}
-    \resumeItemListEnd
-
   \resumeSubHeadingListEnd
 
 
@@ -205,38 +200,22 @@
     \resumeProjectHeading
           {\textbf{Sennen Game Engine} $|$ \emph{Rust, Lua, Python, PyTorch}}{2025 -- Present}
           \resumeItemListStart
-            \resumeItem{Built a Yu-Gi-Oh game engine in Rust with embedded Lua scripting, running 21,000+ EDOPro/ProjectIgnis card scripts unmodified for full card accuracy.}
-            \resumeItem{Differential-tested against the reference ygopro-core C++ engine, achieving 13,153/13,153 cards matched (100\%) in synced state comparison with zero failures.}
+            \resumeItem{Built a Yu-Gi-Oh! game engine in Rust with embedded Lua scripting, executing 21,000+ EDOPro/ProjectIgnis card scripts unmodified for full card-pool accuracy.}
+            \resumeItem{Differential-tested against the reference \texttt{ygopro-core} C++ engine, matching 13{,}153/13{,}153 cards (100\%) in synced-state comparison with zero failures.}
             \resumeItem{Exposed the engine to Python via PyO3 and trained an 18M-parameter PPO self-play reinforcement learning agent with mixed-precision GPU training.}
           \resumeItemListEnd
       \resumeProjectHeading
           {\textbf{DuelScript} $|$ \emph{Rust, PEG, PyO3}}{2025 -- Present}
           \resumeItemListStart
-            \resumeItem{Designed a domain-specific language and compiler in Rust that replaces Lua card scripts with a readable, type-safe declarative format compatible with EDOPro/YGOPro engines.}
-            \resumeItem{Automated migration of 13,219/13,298 existing Lua scripts (99.4\%) with bit-identical engine-compatible output verified against the original Lua.}
+            \resumeItem{Designed a domain-specific language and Rust compiler that replaces Lua card scripts with a readable, type-safe declarative format compatible with EDOPro/YGOPro engines.}
+            \resumeItem{Automated migration of 13{,}219/13{,}298 (99.4\%) existing Lua scripts, with bit-identical engine-compatible output verified against the originals.}
           \resumeItemListEnd
       \resumeProjectHeading
-          {\textbf{Encrypto} $|$ \emph{Python}}{July 2022 -- Present}
+          {\textbf{Encrypto} $|$ \emph{Python, Discord API}}{July 2022 -- Present}
           \resumeItemListStart
-            \resumeItem{Developed a Discord bot capable of encrypting and decrypting messages on user command using the Discord API, providing end-to-end encryption for private conversations.}
+            \resumeItem{Built a Discord bot that encrypts and decrypts messages on demand, giving users lightweight end-to-end encryption inside private channels.}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 
- %-----------REFERENCES-----------
-\section{References}
-\resumeSubHeadingListStart
-\resumeSubheading
-{Alejandro Oranday}
-{\href{mailto:alejandro@oran.day}{\underline{alejandro@oran.day}}}
-{Physics PhD Candidate at Indiana University}{}
-\resumeSubheading
-{Evan Shrestha}
-{\href{mailto:evanshrestha@gmail.com}{\underline{evanshrestha@gmail.com}}}
-{Machine Learning Engineer at Discord}{}
-\resumeSubheading
-{Mathew Puente}
-{\href{mailto:mathewjpuente@gmail.com}{\underline{mathewjpuente@gmail.com}}}
-{Software Engineer at Lockheed Martin}{}
-\resumeSubHeadingListEnd
 %-------------------------------------------
 \end{document}
